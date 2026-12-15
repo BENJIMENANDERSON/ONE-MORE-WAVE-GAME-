@@ -2,11 +2,11 @@ Title: One More Wave
 
 Developer / Credit: Raja Ahsan Saleem Turk
 
-Category: Action (agar poochhe to second option: Shooter)
+Category: Action,Shooter
 
 Tags (8-10): shooter, survival, arcade, roguelite, top-down, neon, endless, upgrades, boss, bullet hell
 
-Short description (1-2 lines):
+Short description:
 Survive endless neon waves, level up, pick powerful upgrades and defeat bosses. How many waves can you last?
 
 Full description:
@@ -24,7 +24,7 @@ Age / PEGI: 7 ya 12 (abstract shapes, no blood, no text chat). Jo portal option 
 Multiplayer: No
 Saves progress: Yes (best score aur settings)
 Ads / monetization: Basic Launch mein ads band hain. Kuch aur nahi.
-Tools used: HTML5 Canvas + vanilla JavaScript. Maine (Claude, AI) ne code likha. Agar portal "AI generated content?" poochhe to Yes likho, jhoot mat bolo.
+Tools used: HTML5 Canvas + vanilla JavaScript.
 Initial file size: ~100 KB
 Uses Escape key: No
-Contains T&C / Privacy: Yes. Game koi personal data collect nahi karta. Contact email wahi daalo jo tumhare docs mein bharoge.
+Contains T&C / Privacy: Yes. Game koi personal data collect nahi karta.
